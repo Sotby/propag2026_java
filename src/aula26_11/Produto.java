@@ -28,7 +28,7 @@ public class Produto {
         } else {
             System.err.println("Valor inserido inválido!");
         }
-    }
+    }   
     double valor_total(){
         return this.estoque*this.valor;
     }
