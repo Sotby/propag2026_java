@@ -1,4 +1,4 @@
-package aula13_11;
+package aula11_13;
 import java.util.*;
 public class caixa_eletronico {
     static Scanner scan = new Scanner(System.in);

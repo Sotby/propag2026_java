@@ -1,4 +1,4 @@
-package aula12_11;
+package aula11_12;
 import javax.swing.*;
 public class salario {
     public static void main(){

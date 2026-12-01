@@ -1,4 +1,4 @@
-package aula17_11;
+package aula11_17;
 import gxp.Leituras;
 public class pesquisa {
     static int max_numeros = 10;

@@ -1,4 +1,4 @@
-package aula16_11;
+package aula11_16;
 import java.util.Scanner;
 public class ExercicioPares {
     static Scanner scan = new Scanner(System.in);

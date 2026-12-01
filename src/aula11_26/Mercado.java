@@ -1,4 +1,4 @@
-package aula26_11;
+package aula11_26;
 import java.util.Scanner;
 public class Mercado {
     static int max_produtos = 100;

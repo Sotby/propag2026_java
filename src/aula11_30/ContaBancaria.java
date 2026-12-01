@@ -1,4 +1,4 @@
-package aula30_11;
+package aula11_30;
 
 public class ContaBancaria {
     private String titular;

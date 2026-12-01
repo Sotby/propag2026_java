@@ -1,4 +1,4 @@
-package aula26_11;
+package aula11_26;
 
 public class Produto {
     int id;
