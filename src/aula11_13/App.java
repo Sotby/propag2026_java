@@ -1,23 +1,11 @@
 package aula11_13;
-import java.util.*;
+import bibliotecas.Scan;
 public class App {
-    static Scanner scan = new Scanner(System.in);
     public static void main(String[] args) throws Exception {
-        boolean erro = false, existe = false;
+        boolean existe = false;
         int numeros[] = {1,2,3,4,5,6,7,8,9,10};
-        int valor = 0;
         System.out.println("Insira um valor a ser buscado: ");
-        do{
-            try{
-                erro = false;
-                valor = scan.nextInt();
-                scan.nextLine();
-            } catch (Exception e) {
-                erro = true;
-                scan.nextLine();
-                System.err.println("Entrada inválida! Tente novamente: ");
-            }
-        } while(erro == true);
+        int valor = Scan.scanint();
         for(int numero : numeros){
             if(numero == valor){
                 existe = true;

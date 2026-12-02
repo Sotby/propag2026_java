@@ -1,5 +1,5 @@
 package atvav3;
-import gxp.Leituras;
+import bibliotecas.Scan;
 
 public class CombinarVetores {
     static int nValores = 5;
@@ -7,11 +7,11 @@ public class CombinarVetores {
         int A[] = new int[nValores], B[] = new int[nValores];
         for(int i = 0; i < nValores; i++){
             System.out.printf("Insira o %dº valor do vetor A: ",i+1);
-            A[i] = Leituras.lerint();
+            A[i] = Scan.scanint();
         }
         for(int i = 0; i < nValores; i++){
             System.out.printf("Insira o %dº valor do vetor B: ",i+1);
-            B[i] = Leituras.lerint();
+            B[i] = Scan.scanint();
         }
         int C[] = new int[nValores];
         int D[] = new int[nValores*2];

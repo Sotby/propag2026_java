@@ -1,5 +1,5 @@
 package aula11_17;
-import gxp.Leituras;
+import bibliotecas.Scan;
 public class pesquisa {
     static int max_numeros = 10;
     public static int ContarPares(int vetor[]){
@@ -21,7 +21,7 @@ public class pesquisa {
         int soma = 0;
         for(int i = 0; i < max_numeros; i++){
             System.out.print("Insira o "+(i+1)+"º número: ");
-            numeros[i] = Leituras.lerint();
+            numeros[i] = Scan.scanint();
             soma+= numeros[i];
         }
         int nPares = ContarPares(numeros);

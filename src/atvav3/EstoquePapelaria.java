@@ -1,8 +1,6 @@
 package atvav3;
-import gxp.Leituras;
-import java.util.Scanner;
+import bibliotecas.Scan;
 public class EstoquePapelaria {
-    static Scanner scan = new Scanner(System.in);
     public static class Produto{
         String nome;
         int quantidade;
@@ -29,7 +27,7 @@ public class EstoquePapelaria {
     static int buscar(Produto produtos[]){
         listar(produtos);
         System.out.print("Insira o codigo do produto: ");
-        int codigo = Leituras.lerint();
+        int codigo = Scan.scanint();
         if(codigo-1 < produtos.length && codigo>0){
             return codigo-1;
         }
@@ -39,7 +37,7 @@ public class EstoquePapelaria {
         int pos = buscar(produtos);
         if(pos != -1){
             System.out.print("Quantos produtos entraram no estoque?\nResposta> ");
-            int entrada = Leituras.lerint();
+            int entrada = Scan.scanint();
             produtos[pos].quantidade+=entrada;
             System.out.println("Estoque atualizado!");
         } else {
@@ -50,7 +48,7 @@ public class EstoquePapelaria {
         int pos = buscar(produtos);
         if(pos != -1){
             System.out.print("Quantas unidades foram vendidas?\nRespota> ");
-            int vendas = Leituras.lerint();
+            int vendas = Scan.scanint();
             if(produtos[pos].quantidade>=vendas){
                 produtos[pos].quantidade-=vendas;
                 System.out.println("Venda: "+vendas*produtos[pos].preco+". Restam "+produtos[pos].quantidade);
@@ -76,7 +74,7 @@ public class EstoquePapelaria {
         int resposta = 0;
         do{
             System.out.printf("===Papelaria===\n1 - Listar estoque\n2 - Entrada de produto\n3 - Venda\n4 - Valor Total do Estoque\n0 - Sair\nResposta> ");
-            resposta = Leituras.lerint();
+            resposta = Scan.scanint();
             switch (resposta) {
                 case 1:
                     listar(estoque);

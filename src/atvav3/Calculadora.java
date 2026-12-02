@@ -1,5 +1,5 @@
 package atvav3;
-import gxp.Leituras;
+import bibliotecas.Scan;
 
 public class Calculadora {
     public static double Somar(double a, double b){
@@ -17,9 +17,9 @@ public class Calculadora {
     public static void main(){
         double a, b;
         System.out.print("Insira o primeiro valor: ");
-        a = Leituras.lerdouble();
+        a = Scan.scandouble();
         System.out.print("Insira o segundo valor: ");
-        b = Leituras.lerdouble();
+        b = Scan.scandouble();
         System.out.println("Soma: "+Somar(a,b));
         System.out.println("Subtração: "+Subtrair(a,b));
         System.out.println("Multiplicação: "+Multiplicar(a,b));

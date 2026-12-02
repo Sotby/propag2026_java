@@ -1,18 +1,18 @@
 package aula11_26;
-import java.util.Scanner;
+
+import bibliotecas.Scan;
+
 public class Mercado {
     static int max_produtos = 100;
     static Produto produtos[] = new Produto[100];
     static int prox_id = 1;
     static int nprodutos = 0;
-    static Scanner scan = new Scanner(System.in);
     static void registrar(){
         if(nprodutos < max_produtos){
-            scan.nextLine();
             System.out.print("Insira o nome do produto> ");
-            String nome = scan.nextLine();
+            String nome = Scan.scanString();
             System.out.print("Insira o valor do produto> ");
-            double valor = scan.nextDouble();
+            double valor = Scan.scandouble();
             produtos[nprodutos] = new Produto(nome,valor,prox_id);
             prox_id++;
             nprodutos++;
@@ -22,7 +22,7 @@ public class Mercado {
     }
     static int busca_id(){
         System.out.print("Insira o ID do produto> ");
-        int id = scan.nextInt();
+        int id = Scan.scanint();
         for(int i = 0; i < nprodutos; i++){
             if(produtos[i].id == id){
                 return i;
@@ -34,7 +34,7 @@ public class Mercado {
         int p = busca_id();
         if(p != -1){
             System.out.print("Insira a quantia a ser adicionada ao estoque> ");
-            int estoque = scan.nextInt();
+            int estoque = Scan.scanint();
             produtos[p].adicionar_estoque(estoque);
         } else {
             System.err.println("ID inválido");
@@ -44,7 +44,7 @@ public class Mercado {
         int p = busca_id();
         if(p != -1){
             System.out.print("Insira a quantia a ser removida do estoque> ");
-            int estoque = scan.nextInt();
+            int estoque = Scan.scanint();
             produtos[p].remover_estoque(estoque);
         } else {
             System.err.println("ID inválido");
@@ -72,16 +72,16 @@ public class Mercado {
         if(p != -1){
             int r = 0;
             System.out.print("O que deseja atualizar?\n1-Nome\n2-Valor\nResposta> ");
-            r = scan.nextInt();
+            r = Scan.scanint();
             switch(r){
                 case 1:
                     System.out.print("Insira o novo nome> ");
-                    String nome = scan.nextLine();
+                    String nome = Scan.scanString();
                     produtos[p].nome = nome;
                 break;
                 case 2:
                     System.out.print("Insira o novo preço> ");
-                    double preco = scan.nextDouble();
+                    double preco = Scan.scandouble();
                     if(preco > 0){
                         produtos[p].valor = preco;
                     } else {
@@ -106,8 +106,7 @@ public class Mercado {
     }
     static void buscar_produto(){
         System.out.print("Como deseja buscar?\n1-ID\n2-Nome\nResposta> ");
-        int r = scan.nextInt();
-        scan.nextLine();
+        int r = Scan.scanint();
         switch(r){
             case 1:
                 int p = busca_id();
@@ -119,7 +118,7 @@ public class Mercado {
             break;
             case 2:
                 System.out.print("Insira o nome do produto buscado> ");
-                String nome = scan.nextLine();
+                String nome = Scan.scanString();
                 for(int i = 0; i < nprodutos; i++){
                     if(produtos[i].nome.contains(nome)){
                         produtos[i].exibir();
@@ -131,7 +130,7 @@ public class Mercado {
         int r = -1;
         do{
             System.out.printf("x===Sistema Mercado===x\n1-Registrar Produto\n2-Adicionar Estoque\n3-Remover Estoque\n4-Listar Produtos\n5-Remover produto\n6-Atualizar Produto\n7-Valor total de um produto\n8-Buscar Produto\n0-Sair\nResposta> ");
-            r = scan.nextInt();
+            r = Scan.scanint();
             switch(r){
                 case 1:
                     registrar();

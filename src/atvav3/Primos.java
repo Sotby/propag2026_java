@@ -1,5 +1,5 @@
 package atvav3;
-import gxp.Leituras;
+import bibliotecas.Scan;
 
 public class Primos {
     static int tamanho_vetor = 8;
@@ -29,7 +29,7 @@ public class Primos {
         int valores[] = new int[tamanho_vetor];
         for(int i = 0; i < tamanho_vetor; i++){
             System.out.printf("Insira o valor do %dº número: ",i+1);
-            valores[i] = Leituras.lerint();
+            valores[i] = Scan.scanint();
         }
         int primos[] = filtrarprimos(valores);
         System.out.print("Primos encontrados: ");

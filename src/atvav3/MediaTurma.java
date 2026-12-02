@@ -1,5 +1,5 @@
 package atvav3;
-import gxp.Leituras;
+import bibliotecas.Scan;
 public class MediaTurma {
     static int nNotas = 5;
     public static void main(){
@@ -9,7 +9,7 @@ public class MediaTurma {
         notas = new double[nNotas];
         for(int i = 0; i < nNotas; i++){
             System.out.print("Insira a nota do "+(i+1)+"º aluno:");
-            notas[i] = Leituras.lerdouble();
+            notas[i] = Scan.scandouble();
             if(notas[i]>10) notas[i] = 10;
             if(notas[i]<0) notas[i] = 0;
             total += notas[i];

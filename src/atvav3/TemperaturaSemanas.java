@@ -1,5 +1,5 @@
 package atvav3;
-import gxp.Leituras;
+import bibliotecas.Scan;
 public class TemperaturaSemanas{
     public static void main(){
         String DiasSemana[] = {"Domingo","Segunda-Feira","Terça-Feira","Quarta-Feira","Quinta-Feira","Sexta-Feira","Sabado"};
@@ -9,7 +9,7 @@ public class TemperaturaSemanas{
         temperaturas = new double[7];
         for(int i = 0; i < 7; i++){
             System.out.print("Insira a temperatura de "+DiasSemana[i]+":");
-            temperaturas[i] = Leituras.lerdouble();
+            temperaturas[i] = Scan.scandouble();
             total += temperaturas[i];
             if(temperaturas[maior]< temperaturas[i]) maior = i;
         }

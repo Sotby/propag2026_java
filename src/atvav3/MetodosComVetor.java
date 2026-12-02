@@ -1,11 +1,11 @@
 package atvav3;
-import gxp.Leituras;
+import bibliotecas.Scan;
 
 public class MetodosComVetor {
     public static int[] LerVetor(int[] vetor){
         for(int i = 0; i < vetor.length;i++){
             System.out.print("Insira o "+(i+1)+"º valor: ");
-            vetor[i] = Leituras.lerint();
+            vetor[i] = Scan.scanint();
         }
         return  vetor;
     }
@@ -52,7 +52,7 @@ public class MetodosComVetor {
         System.out.println("Média: "+Media(vetor));
         System.out.println("Maior: "+Maior(vetor));
         System.out.print("Deseja contar qual valor? ");
-        int valor = Leituras.lerint();
+        int valor = Scan.scanint();
         System.out.println("O valor "+valor+" aparece "+Contar(vetor,valor)+" vez(es).");
         
     }

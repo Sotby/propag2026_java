@@ -1,5 +1,5 @@
 package atvav3;
-import gxp.Leituras;
+import bibliotecas.Scan;
 
 public class MediaComMetodo{
     public static double CalcularMedia(double n1, double n2){
@@ -15,9 +15,9 @@ public class MediaComMetodo{
     public static void main(){
         double notas[] = new double[2];
         System.out.print("Insira a primeira nota: ");
-        notas[0] = Leituras.lerdouble();
+        notas[0] = Scan.scandouble();
         System.out.print("Insira a segunda nota: ");
-        notas[1] = Leituras.lerdouble();
+        notas[1] = Scan.scandouble();
         double media = CalcularMedia(notas[0],notas[1]);
         System.out.println("Nota 1: "+notas[0]);
         System.out.println("Nota 2: "+notas[1]);

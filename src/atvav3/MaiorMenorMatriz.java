@@ -1,5 +1,5 @@
 package atvav3;
-import gxp.Leituras;
+import bibliotecas.Scan;
 
 public class MaiorMenorMatriz {
     static int linhas = 4;
@@ -10,7 +10,7 @@ public class MaiorMenorMatriz {
         for(int i = 0; i < linhas;i++){
             for(int j = 0; j < colunas; j++){
                 System.out.printf("Insira o valor da posição [%d][%d]: ",i,j);
-                matriz[i][j] = Leituras.lerint();
+                matriz[i][j] = Scan.scanint();
                 if(i == 0 && j==0){
                     maior = menor = matriz[i][j];
                 } else{

@@ -1,5 +1,5 @@
 package aula11_17;
-import gxp.Leituras;
+import bibliotecas.Scan;
 public class matriz {
     static int max_linhas = 4;
     static int max_colunas = 3;
@@ -8,7 +8,7 @@ public class matriz {
         for(int i = 0; i < max_linhas; i++){
             for(int j = 0; j < max_colunas; j++){
                 System.out.print("Insira o valor da linha "+(i+1)+" coluna "+(j+1)+":");
-                matriz[i][j] = Leituras.lerint();
+                matriz[i][j] = Scan.scanint();
             }
         }
         return matriz;

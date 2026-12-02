@@ -1,5 +1,5 @@
 package atvav3;
-import gxp.Leituras;
+import bibliotecas.Scan;
 
 public class RemoverRepetidos {
     static int tamanho = 10;
@@ -7,7 +7,7 @@ public class RemoverRepetidos {
         int valores[] = new int[tamanho];
         for(int i = 0; i < tamanho;i++){
             System.out.printf("Insira %dº valor: ",i+1);
-            valores[i] = Leituras.lerint();
+            valores[i] = Scan.scanint();
         }
         int SemRepetidos[] = new int[tamanho];
         int k = 0;

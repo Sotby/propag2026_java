@@ -1,5 +1,5 @@
 package atvav3;
-import gxp.Leituras;
+import bibliotecas.Scan;
 
 public class Diagonais {
     static int tamanho = 4;
@@ -16,7 +16,7 @@ public class Diagonais {
         for(int i = 0; i < tamanho; i++){
             for(int j = 0; j<tamanho;j++){
                 System.out.printf("Insira o valor da posição [%d][%d]: ",i,j);
-                matriz[i][j] = Leituras.lerint();
+                matriz[i][j] = Scan.scanint();
             }
         }
         int SomaPrincipal = 0,SomaSecundaria = 0;

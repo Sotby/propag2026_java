@@ -1,5 +1,5 @@
 package atvav3;
-import gxp.Leituras;
+import bibliotecas.Scan;
 
 public class SomaPorLinha {
     static int linhas = 3;
@@ -9,7 +9,7 @@ public class SomaPorLinha {
         for(int i = 0; i < linhas; i++){
             for(int j = 0; j < colunas; j++){
                 System.out.printf("Insira a %dª nota do aluno %d: ",j+1,i+1);
-                notas[i][j] = Leituras.lerint();
+                notas[i][j] = Scan.scanint();
             }
         }
         int total = 0;

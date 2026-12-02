@@ -1,5 +1,5 @@
 package atvav3;
-import gxp.Leituras;
+import bibliotecas.Scan;
 public class TotalDeVendasPorDia {
     static int linhas = 3;
     static int colunas = 4;
@@ -8,7 +8,7 @@ public class TotalDeVendasPorDia {
         for(int i = 0; i < linhas;i++){
             for(int j = 0; j < colunas;j++){
                 System.out.printf("Insira o número de vendas do vendedor %d no dia %d: ",i+1,j+1);
-                vendas[i][j] = Leituras.lerint();
+                vendas[i][j] = Scan.scanint();
             }
         }
         int maior = 0, maiordia = 0;

@@ -1,21 +1,18 @@
 package atvav3;
-import java.util.Scanner;
-
-import gxp.Leituras;
+import bibliotecas.Scan;
 public class BoletimDaTurma {
     static int nAlunos = 4;
     static int nNotas = 3;
-    static Scanner scan = new Scanner(System.in);
     public static void main(){
         String nomes[] = new String[nAlunos];
         String Disciplinas[] = {"Logica","Banco de Dados","Redes"};
         double notas[][] = new double[nAlunos][nNotas];
         for(int i = 0; i < nAlunos; i++){
             System.out.printf("Insira o nome do %dº aluno: ",i+1);
-            nomes[i] = scan.nextLine();
+            nomes[i] = Scan.scanString();
             for(int j = 0; j < nNotas; j++){
                 System.out.printf("Insira a nota de %s em %s: ",nomes[i],Disciplinas[j]);
-                notas[i][j] = Leituras.lerdouble();
+                notas[i][j] = Scan.scandouble();
             }
         }
         double MaiorMedia = 0;

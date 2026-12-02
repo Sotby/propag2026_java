@@ -1,11 +1,10 @@
 package aula11_12;
 import java.time.*;
-import java.util.*;
+import bibliotecas.Scan;
 public class lista_tarefas {
     final static int max_tarefas = 20;
     static tarefa tarefas[];
     static int nun_tarefas = 0, ultimo_id = 0;
-    static Scanner scan = new Scanner(System.in);
     public static int busca_id(int id){
         for(int i = 0; i < nun_tarefas; i++){
             if(tarefas[i].id == id){
@@ -29,7 +28,7 @@ public class lista_tarefas {
             tarefas[nun_tarefas] = new tarefa();
             System.out.print("Insira o nome da tarefa: ");
             do{
-                tarefas[nun_tarefas].nome = scan.nextLine();
+                tarefas[nun_tarefas].nome = Scan.scanString();
                 if(tarefas[nun_tarefas].nome.isBlank()){
                     System.err.println("O nome não pode estar vazio!Tente novamente");
                 }
@@ -37,7 +36,7 @@ public class lista_tarefas {
             System.out.print("Insira a descrição da tarefa: ");
             tarefas[nun_tarefas].id = ultimo_id + 1;
             ultimo_id++;
-            tarefas[nun_tarefas].descricao = scan.nextLine();
+            tarefas[nun_tarefas].descricao = Scan.scanString();
             tarefas[nun_tarefas].status = "Pendente";
             tarefas[nun_tarefas].data_criacao = LocalDate.now();
             nun_tarefas++;
@@ -66,30 +65,19 @@ public class lista_tarefas {
         int p = busca_id(id);
         if(p != -1){
             int r = 0;
-            boolean error = false;
             System.out.println("1-Nome: "+tarefas[p].nome);
             System.out.println("2-Descrição: "+tarefas[p].descricao);
             System.out.println("3-Cancelar alteração");
             System.out.println("O que deseja alterar?");
-            do{
-                error = false;
-                try{
-                    r = scan.nextInt();
-                    scan.nextLine();
-                } catch (Exception e){
-                    scan.next();
-                    error = true;
-                    System.err.println("Entrada Inválida! Tente novamente:");
-                }
-            } while(error == true);
+            r = Scan.scanint();
             switch(r){
                 case 1:
                     System.out.println("Insira o novo nome: ");
-                    tarefas[p].nome = scan.nextLine();
+                    tarefas[p].nome = Scan.scanString();
                 break;
                 case 2:
                     System.out.println("Insira a nova descrição: ");
-                    tarefas[p].descricao = scan.nextLine();
+                    tarefas[p].descricao = Scan.scanString();
                 break;
                 case 3:
                     System.out.println("Cancelado");
@@ -107,68 +95,27 @@ public class lista_tarefas {
     public static void main(String[] args) throws Exception {
         tarefas = new tarefa[max_tarefas];
         int input = 0;
-        boolean erro = false;
         do{
             System.out.print("Sistema de Gerenciamento de Tarefas\n1-Cadastrar tarefa\n2-Atualizar Tarefa\n3-Concluir uma tarefa\n4-Listar Tarefas\n5-Deletar Tarefa\n6-Sair\nResposta: ");
-            do{
-                erro = false;
-                try{
-                    input = scan.nextInt();
-                    scan.nextLine();
-                } catch (Exception e){
-                    scan.nextLine();
-                    erro = true;
-                    System.err.println("Entrada inválida! Tente novamente:");
-                }
-            } while (erro == true);
+            input = Scan.scanint();
             switch (input) {
                 case 1:
                     cadastrar();
                 break;
                 case 2:
                     System.out.print("Insira o ID da tarefa que deseja atualizar: ");
-                    do{
-                        erro = false;
-                        try{
-                            atualizar(scan.nextInt());
-                            scan.nextLine();
-                        } catch (Exception e){
-                            scan.nextLine();
-                            erro = true;
-                            System.err.println("Entrada inválida! Tente novamente:");
-                        }
-                    } while(erro == true);
+                    atualizar(Scan.scanint());
                 break;
                 case 3:
                     System.out.print("Insira o ID da tarefa que deseja atualizar: ");
-                    do{
-                        erro = false;
-                        try{
-                            Concluir(scan.nextInt());
-                            scan.nextLine();
-                        } catch (Exception e){
-                            scan.nextLine();
-                            erro = true;
-                            System.err.println("Entrada inválida! Tente novamente:");
-                        }
-                    } while(erro == true);
+                    Concluir(Scan.scanint());
                 break;
                 case 4:
                     listar();
                 break;
                 case 5:
                     System.out.print("Insira o ID da tarefa que deseja atualizar: ");
-                    do{
-                        erro = false;
-                        try{
-                            deletar(scan.nextInt());
-                            scan.nextLine();
-                        } catch (Exception e){
-                            scan.nextLine();
-                            erro = true;
-                            System.err.println("Entrada inválida! Tente novamente:");
-                        }
-                    } while(erro == true);
+                    deletar(Scan.scanint());
                 break;
                 case 6: 
                     System.out.println("Saindo...");

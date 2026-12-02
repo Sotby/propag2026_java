@@ -1,17 +1,16 @@
 package atvav3;
-import java.util.Scanner;
+import bibliotecas.Scan;
 public class BuscaNomes {
     static int nNomes = 6;
-    static Scanner scan = new Scanner(System.in);
     public static void main(){
         String nomes[] = new String[nNomes];
         int contagem = 0;
         for(int i = 0; i < nNomes; i++){
             System.out.printf("Insira o %dº nome: ",i+1);
-            nomes[i] = scan.nextLine();
+            nomes[i] = Scan.scanString();
         }
         System.out.printf("Insira um nome para ser buscado: ");
-        String busca = scan.nextLine();
+        String busca = Scan.scanString();
         String minuscula = busca.toLowerCase();
         for(int i = 0; i < nNomes; i++){
             if(nomes[i].toLowerCase().equals(minuscula)){

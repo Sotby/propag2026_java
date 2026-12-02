@@ -1,5 +1,5 @@
 package atvav3;
-import gxp.Leituras;
+import bibliotecas.Scan;
 public class ReajusteSalario {
     static int nSalarios = 5;
     public static void MostrarSalarios(double salarios[]){
@@ -15,7 +15,7 @@ public class ReajusteSalario {
         for(int i = 0; i < nSalarios; i++){
             System.out.print("Insira o salario do "+(i+1)+"º funcionário: ");
             do{
-                salarios[i] = Leituras.lerdouble();
+                salarios[i] = Scan.scandouble();
                 if(salarios[i] <= 0) System.err.println("Salario inválido! Tente novamente:");
             } while(salarios[i] <= 0);
         }

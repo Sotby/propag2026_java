@@ -1,7 +1,8 @@
 package aula11_11;
-import java.util.Scanner;
+
+import bibliotecas.Scan;
+
 public class calculadora {
-    static Scanner scanner = new Scanner(System.in);
     static float mul(float a, float b){
         return a*b;
     }
@@ -50,7 +51,7 @@ public class calculadora {
             int casas_decimais = 1;
             char operator = '\0';
             System.out.println("Calculadora");
-            input = scanner.nextLine();
+            input = Scan.scanString();
             for(int i = 0; i < input.length(); i++){
                 if(input.charAt(i) >= 48 && input.charAt(i) <= 57){   
                     if(decimal == false){

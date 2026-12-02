@@ -1,5 +1,5 @@
 package atvav3;
-import gxp.Leituras;
+import bibliotecas.Scan;
 
 public class BubbleSort {
     static int tamanho_vetor = 8;
@@ -35,7 +35,7 @@ public class BubbleSort {
         int valores[] = new int[tamanho_vetor];
         for(int i = 0; i < tamanho_vetor;i++){
             System.out.printf("Insira o %dº valor: ",i+1);
-            valores[i] = Leituras.lerint();
+            valores[i] = Scan.scanint();
         }
         bubblesort(valores);
     }

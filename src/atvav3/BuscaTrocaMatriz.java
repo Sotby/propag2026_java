@@ -1,5 +1,5 @@
 package atvav3;
-import gxp.Leituras;
+import bibliotecas.Scan;
 
 public class BuscaTrocaMatriz {
     static int linhas = 4;
@@ -39,10 +39,10 @@ public class BuscaTrocaMatriz {
             {70,80}
         };
         System.out.print("Qual valor deseja buscar?\nResposta: ");
-        int resposta = Leituras.lerint();
+        int resposta = Scan.scanint();
         if(existe(matriz,resposta)){
             System.out.print("Valor encontrado, por qual valor deseja substitui-lo?\nResposta: ");
-            resposta = Leituras.lerint();
+            resposta = Scan.scanint();
             substituir(matriz,resposta);
             System.out.println("Matriz Alterada: ");
             mostar(matriz);

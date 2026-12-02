@@ -1,5 +1,5 @@
 package atvav3;
-import gxp.Leituras;
+import bibliotecas.Scan;
 
 public class JogoDaVelha {
     static boolean temespaco(char jogo[][]){
@@ -42,10 +42,10 @@ public class JogoDaVelha {
     static void inserir(char jogador, char jogo[][]){
         while(true){
             System.out.print("Insira a linha: ");
-            int linha = Leituras.lerint();
+            int linha = Scan.scanint();
             linha--;
             System.out.print("Insira a coluna: ");
-            int coluna = Leituras.lerint();
+            int coluna = Scan.scanint();
             coluna--;
             if(linha >= 0 && linha <3 && coluna >=0 && coluna <3){
                 if(jogo[linha][coluna] == ' '){
