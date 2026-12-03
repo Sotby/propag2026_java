@@ -115,7 +115,7 @@ public class mercado {
             int r = Scan.scanint();
             switch(r){
                 case 1:
-                    for(int i = p; i < n_produtos; i++){
+                    for(int i = p; i < n_produtos-1; i++){
                         produtos[i] = produtos[i+1];
                     }
                     n_produtos--; 

@@ -33,10 +33,8 @@ public class Scan {
         while(true){
             try{
                 r = scanner.nextLine();
-                scanner.nextLine();
                 return r;
             } catch (Exception e){
-                scanner.nextLine();
                 System.err.println("Entrada inválida tente novamente");
             }
         }
