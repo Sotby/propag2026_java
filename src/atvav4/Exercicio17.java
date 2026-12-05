@@ -1,6 +1,6 @@
 package atvav4;
 
-public class Exercico17 {
+public class Exercicio17 {
     public static void main(){
         Aluno alunos[] = {
             new Aluno("Luiz", 8, 9),
