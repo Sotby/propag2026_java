@@ -1,4 +1,4 @@
-package atvav4;
+package lista_vetor_objetos;
 
 public class Exercicio15 {
     static int contarNaFaixa(ContaBancaria contas[],double minimo, double maximo){

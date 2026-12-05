@@ -1,4 +1,4 @@
-package atvav4;
+package lista_vetor_objetos;
 
 public class Exercicio17 {
     public static void main(){

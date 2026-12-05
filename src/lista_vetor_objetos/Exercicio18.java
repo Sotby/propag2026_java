@@ -1,4 +1,4 @@
-package atvav4;
+package lista_vetor_objetos;
 import java.util.Scanner;
 public class Exercicio18 {
     static Scanner scan = new Scanner(System.in);

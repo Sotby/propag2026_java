@@ -1,4 +1,4 @@
-package atvav4;
+package lista_vetor_objetos;
 public class Aluno {
     private String nome;
     private double notas[] = new double[2];

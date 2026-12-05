@@ -1,4 +1,4 @@
-package atvav4;
+package lista_vetor_objetos;
 
 public class Produto {
     private String nome;

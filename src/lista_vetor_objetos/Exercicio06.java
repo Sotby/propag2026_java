@@ -1,4 +1,4 @@
-package atvav4;
+package lista_vetor_objetos;
 
 public class Exercicio06 {
     static int buscaPorNome(Aluno alunos[], String nome){

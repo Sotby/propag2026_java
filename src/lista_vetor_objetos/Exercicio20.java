@@ -1,4 +1,4 @@
-package atvav4;
+package lista_vetor_objetos;
 
 public class Exercicio20 {
     static int buscarPorConta(ContaBancaria contas[], int conta){

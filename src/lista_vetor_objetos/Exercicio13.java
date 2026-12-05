@@ -1,4 +1,4 @@
-package atvav4;
+package lista_vetor_objetos;
 
 public class Exercicio13 {
     static void exibirFaixaSalarial(Funcionario funcionarios[], double minimo, double maximo){
