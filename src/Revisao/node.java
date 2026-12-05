@@ -1,4 +1,4 @@
-package revisao;
+package Revisao;
 public class node {
     int valor;
     node prox;
